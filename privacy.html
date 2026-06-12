@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="施法日志隐私政策与用户支持说明">
+  <title>施法日志 · 隐私政策</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #050914;
+      --panel: rgba(11, 19, 38, 0.82);
+      --line: rgba(80, 209, 255, 0.18);
+      --text: #edf7ff;
+      --muted: #9bb0c8;
+      --cyan: #45d9ff;
+      --blue: #3984ff;
+      --gold: #ffc650;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 50% -10%, rgba(35, 126, 255, 0.22), transparent 36rem),
+        linear-gradient(180deg, #050914 0%, #070d1b 100%);
+      font: 16px/1.75 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC",
+        "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+    }
+
+    .shell {
+      width: min(760px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 64px 0 80px;
+    }
+
+    header {
+      padding: 34px 30px;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background:
+        linear-gradient(135deg, rgba(69, 217, 255, 0.10), transparent 45%),
+        var(--panel);
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.28);
+    }
+
+    .tag {
+      margin: 0 0 10px;
+      color: var(--cyan);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(30px, 7vw, 48px);
+      line-height: 1.15;
+      letter-spacing: -0.04em;
+    }
+
+    .lead {
+      max-width: 620px;
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    nav a {
+      padding: 8px 13px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--text);
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.035);
+    }
+
+    main {
+      padding: 18px 4px 0;
+    }
+
+    section {
+      padding: 28px 26px;
+      border-bottom: 1px solid var(--line);
+      scroll-margin-top: 20px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 21px;
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      margin: 10px 0;
+    }
+
+    ul {
+      margin: 10px 0;
+      padding-left: 1.25em;
+    }
+
+    li + li {
+      margin-top: 7px;
+    }
+
+    strong {
+      color: #ffffff;
+    }
+
+    .notice {
+      margin: 22px 0 0;
+      padding: 18px 20px;
+      border: 1px solid rgba(255, 198, 80, 0.24);
+      border-radius: 18px;
+      color: #ffe8b2;
+      background: rgba(255, 198, 80, 0.055);
+    }
+
+    footer {
+      padding: 30px 4px 0;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        color-scheme: light;
+        --bg: #f5f8ff;
+        --panel: rgba(255, 255, 255, 0.88);
+        --line: rgba(26, 111, 190, 0.16);
+        --text: #10213a;
+        --muted: #53677e;
+        --cyan: #007fa8;
+      }
+
+      body {
+        background:
+          radial-gradient(circle at 50% -10%, rgba(71, 161, 255, 0.20), transparent 36rem),
+          linear-gradient(180deg, #f7f9ff 0%, #eef4ff 100%);
+      }
+
+      strong {
+        color: #07182f;
+      }
+
+      .notice {
+        color: #6c4b00;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .shell {
+        padding-top: 24px;
+      }
+
+      header {
+        padding: 28px 22px;
+        border-radius: 22px;
+      }
+
+      section {
+        padding: 26px 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <p class="tag">Privacy Firewall / 隐私防火墙</p>
+      <h1>施法日志隐私政策</h1>
+      <p class="lead">
+        私人施法档案应该留在私人设备里。施法日志坚持本地优先，不要求账号，
+        不植入广告，也不会把你的记录拿去做用户画像。
+      </p>
+      <nav aria-label="页面导航">
+        <a href="./">支持中心</a>
+        <a href="#privacy">隐私政策</a>
+        <a href="#watch">Watch 与健康数据</a>
+        <a href="#rights">数据管理</a>
+        <a href="#support">用户支持</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="privacy">
+        <h2>1. 适用范围</h2>
+        <p>
+          本政策适用于“施法日志”iPhone App、随附的 Apple Watch App 和桌面小组件。
+          最近更新日期：<strong>2026 年 6 月 12 日</strong>。
+        </p>
+      </section>
+
+      <section>
+        <h2>2. 我们如何处理数据</h2>
+        <p>
+          施法日志无需注册或登录。施法、冷却、每日状态、偏好设置及趋势结果默认保存在
+          用户自己的设备上。当前版本不设开发者服务器，不会自动将这些记录上传给开发者或第三方。
+        </p>
+        <p>
+          App 不包含第三方广告 SDK、跨 App 追踪工具或用于建立广告画像的分析服务，
+          也不使用 Cookie。
+        </p>
+      </section>
+
+      <section>
+        <h2>3. 设备权限</h2>
+        <ul>
+          <li><strong>Face ID：</strong>仅用于在本机解锁施法日志。生物识别信息由 Apple 系统处理，App 无法读取或保存你的面容数据。</li>
+          <li><strong>通知：</strong>仅在你主动开启后发送低敏感度的本地提醒，锁屏通知不会展示具体记录内容。</li>
+          <li><strong>文件访问：</strong>仅在你主动导出、备份或恢复数据时访问你选择的文件位置。</li>
+        </ul>
+      </section>
+
+      <section id="watch">
+        <h2>4. Apple Watch 与健康数据</h2>
+        <p>
+          当你在 Apple Watch 上手动开始记录时，App 可在获得授权后读取记录期间的心率，
+          并使用腕部动作传感器生成时间、心率和动作节律摘要。摘要通过 Apple 提供的
+          WatchConnectivity 在你的 Apple Watch 与 iPhone 之间传递。
+        </p>
+        <p>
+          可选的高频心率模式只在手动记录期间临时运行。记录结束后，原始高频采样会被丢弃，
+          不会保存为 Apple 体能训练，也不会写入 Apple 健康。
+        </p>
+        <p>
+          健康与动作数据仅用于 App 的个人记录和趋势展示，不用于广告、数据交易、信用判断，
+          也不会被开发者用于识别具体行为或作出医疗诊断。
+        </p>
+      </section>
+
+      <section>
+        <h2>5. 备份、导出与共享</h2>
+        <p>
+          只有在你主动操作时，App 才会生成 JSON 备份或 CSV 表格，并交由系统共享面板或文件选择器处理。
+          文件保存位置和接收对象由你决定。文件离开 App 后，其安全性受你选择的存储或分享服务政策约束。
+        </p>
+      </section>
+
+      <section id="rights">
+        <h2>6. 数据保留与删除</h2>
+        <p>
+          记录会一直保存在设备上，直到你删除单条记录、在设置中清空全部日志，或卸载 App。
+          如曾经手动导出或备份，你还需要在对应的文件位置自行删除副本。
+        </p>
+        <p>
+          因为当前版本不会把个人记录上传给开发者，开发者通常也没有可供查询、更正或删除的服务器副本。
+        </p>
+      </section>
+
+      <section>
+        <h2>7. 成年用户与健康说明</h2>
+        <p>
+          施法日志面向成年人，不以儿童为目标用户。本应用用于私人记录与自我观察，
+          不提供医疗建议、诊断或治疗。若出现持续疼痛、麻木、肿胀或其他不适，请停止刺激并咨询专业医疗人员。
+        </p>
+      </section>
+
+      <section>
+        <h2>8. 政策变更</h2>
+        <p>
+          如果未来增加账号、云同步、第三方服务或改变数据用途，我们会先更新本政策和 App 内说明，
+          并在需要时重新征得授权。政策更新日期会显示在本页面顶部。
+        </p>
+      </section>
+
+      <section id="support">
+        <h2>9. 用户支持与联系</h2>
+        <p>
+          遇到数据备份、Apple Watch 同步、权限或隐私问题时，请发送邮件至
+          <a href="mailto:seancheng_chn@icloud.com">seancheng_chn@icloud.com</a>，
+          并附上设备型号、系统版本和 App 版本。
+        </p>
+        <div class="notice">
+          请勿在支持信息中发送你的私人施法记录、健康数据、导出文件或其他敏感个人信息。
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 施法日志 · 本页面不使用统计脚本、Cookie 或追踪技术
+    </footer>
+  </div>
+</body>
+</html>
